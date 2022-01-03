@@ -1,1 +1,14 @@
-Welcome to the adytext wiki!
+//AppKey IronSource
+AppKeyBegin##{12aacd445}##LastAppKey
+
+//Susppennd game
+IsSusspendBegin##{false}##LastIsSusspend                             //false :if the app in Store 
+
+UrlIconBegin##{https://lostertime.com/IpTv/DATA/icone/theLastoneIcon.png}##LastUrlIcon   //icon of the game
+
+PackageNameBegin##{com.androworld.lastfiddlerphotoeditor}##LastPackageName     //package of the new game 
+
+TitleBegin##{Photo Lab Editor Pro}##LastadTitle                            //title of the game
+
+//more game
+moregameBegin##{https://play.google.com/store/apps/developer?id=reddit+Inc.&gl=MA}##Lastmoregame
